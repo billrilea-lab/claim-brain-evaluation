@@ -28,5 +28,3 @@ that draft — a human always sends.
 **$129.00/month to start. No tiers. No higher level exists.**
 
 Publisher: LemDev · Contact: desk@lemdev.com
-
-*No license numbers on this product. Not affiliated with Day AI; this pack studies their public playbook and rebuilds it for claims, locally.*

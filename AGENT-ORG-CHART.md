@@ -1,5 +1,5 @@
 # PAOS Agent Org Chart — agents with jobs, not chatbots
-*Steal from Day AI, rebuilt for claims and for Bill's rules. Every agent: Name · Job · Reports to · Can do alone · Must ask first · Never · Skills · Schedule.*
+*By LemDev, built for claims firms. Every agent: Name · Job · Reports to · Can do alone · Must ask first · Never · Skills · Schedule.*
 
 | Agent | Job | Reports to | Can do alone | Must ask first | Never |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | **Draft Preparer** | Build carrier/client packets from signed pieces, in order, and place them in Drafts | Firm owner | Assemble, attach, verify each attachment page-one | — | **Send anything to a carrier or a client. Ever. The owner sends.** |
 | **Payment Matcher** | Match carrier payments to claims, preview against limits, save the check record | Bookkeeper / owner | Preview + draft the match | Post a match | Move money |
 
-## Skills Library — two publish modes (Day AI steal)
+## Skills Library — two publish modes
 - **Managed:** every agent follows the source skill. Fix once, fixed everywhere.
 - **Template:** each agent/person gets a copy to tune. Their tuning never overwrites the source.
 Every skill keeps its versions. Corrected work is never silently overwritten.
